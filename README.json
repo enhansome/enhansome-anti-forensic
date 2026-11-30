@@ -39,11 +39,11 @@
                 "id": 9405122,
                 "language": "Meson",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T23:00:39Z",
+                "last_commit": "2026-11-29T22:12:29Z",
                 "open_issues": 1968,
                 "owner": "frida",
                 "repo": "frida",
-                "stars": 23063,
+                "stars": 23087,
                 "topics": [
                   "frida",
                   "instrumentation",
@@ -223,7 +223,7 @@
                 "open_issues": 7,
                 "owner": "korczis",
                 "repo": "foremost",
-                "stars": 382,
+                "stars": 383,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:09:42.693Z"
@@ -389,7 +389,7 @@
                 "open_issues": 406,
                 "owner": "sleuthkit",
                 "repo": "autopsy",
-                "stars": 3468,
+                "stars": 3467,
                 "topics": [
                   "forensics",
                   "java"
@@ -988,10 +988,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-02T14:05:42Z",
-                "open_issues": 32,
+                "open_issues": 33,
                 "owner": "qazbnm456",
                 "repo": "awesome-web-security",
-                "stars": 14113,
+                "stars": 14119,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1223,11 +1223,11 @@
                 "id": 17578592,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T11:57:03Z",
+                "last_commit": "2026-11-29T23:34:44Z",
                 "open_issues": 288,
                 "owner": "bleachbit",
                 "repo": "bleachbit",
-                "stars": 7634,
+                "stars": 7641,
                 "topics": [
                   "antiforensics",
                   "bleachbit",
@@ -1287,10 +1287,10 @@
                 "language": "C",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-27T12:38:51Z",
-                "open_issues": 90,
+                "open_issues": 91,
                 "owner": "tuxera",
                 "repo": "ntfs-3g",
-                "stars": 1551,
+                "stars": 1552,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:09:42.693Z"
@@ -1855,7 +1855,7 @@
                 "open_issues": 14,
                 "owner": "KuroLabs",
                 "repo": "stegcloak",
-                "stars": 3939,
+                "stars": 3940,
                 "topics": [
                   "cipher",
                   "compression",
@@ -2265,7 +2265,7 @@
                     "open_issues": 35,
                     "owner": "DAI-Lab",
                     "repo": "SteganoGAN",
-                    "stars": 394,
+                    "stars": 395,
                     "topics": [
                       "generative-adversarial-networks",
                       "steganography"
@@ -2491,7 +2491,7 @@
                 "open_issues": 34,
                 "owner": "hephaest0s",
                 "repo": "usbkill",
-                "stars": 4692,
+                "stars": 4693,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:09:42.693Z"
@@ -2713,7 +2713,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:33:52.007Z",
+    "last_updated": "2026-11-30T01:17:58.395Z",
     "original_repository_info": {
       "archived": false,
       "description": "Tools and packages that are used for countering forensic activities, including encryption, steganography, and anything that modify attributes. This all includes tools to work with anything in general that makes changes to a system for the purposes of hiding information.",
@@ -2722,7 +2722,7 @@
       "language": "HTML",
       "license": "NOASSERTION",
       "last_commit": "2023-11-27T11:25:55Z",
-      "open_issues": 5,
+      "open_issues": 6,
       "owner": "shadawck",
       "repo": "awesome-anti-forensic",
       "stars": 1060,
