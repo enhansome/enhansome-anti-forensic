@@ -39,11 +39,11 @@
                 "id": 9405122,
                 "language": "Meson",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T22:12:29Z",
+                "last_commit": "2026-11-30T14:49:29Z",
                 "open_issues": 1968,
                 "owner": "frida",
                 "repo": "frida",
-                "stars": 23087,
+                "stars": 23095,
                 "topics": [
                   "frida",
                   "instrumentation",
@@ -159,7 +159,7 @@
                 "open_issues": 96,
                 "owner": "cgsecurity",
                 "repo": "testdisk",
-                "stars": 2705,
+                "stars": 2706,
                 "topics": [
                   "datacarving",
                   "datarecovery",
@@ -362,7 +362,7 @@
                 "open_issues": 221,
                 "owner": "volatilityfoundation",
                 "repo": "volatility",
-                "stars": 8059,
+                "stars": 8060,
                 "topics": [
                   "malware",
                   "memory",
@@ -389,7 +389,7 @@
                 "open_issues": 406,
                 "owner": "sleuthkit",
                 "repo": "autopsy",
-                "stars": 3467,
+                "stars": 3469,
                 "topics": [
                   "forensics",
                   "java"
@@ -413,7 +413,7 @@
                 "open_issues": 501,
                 "owner": "sleuthkit",
                 "repo": "sleuthkit",
-                "stars": 3206,
+                "stars": 3207,
                 "topics": [
                   "forensics",
                   "incident-response",
@@ -559,7 +559,7 @@
                 "open_issues": 69,
                 "owner": "simsong",
                 "repo": "bulk_extractor",
-                "stars": 1452,
+                "stars": 1453,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:09:42.693Z"
@@ -991,7 +991,7 @@
                 "open_issues": 33,
                 "owner": "qazbnm456",
                 "repo": "awesome-web-security",
-                "stars": 14119,
+                "stars": 14121,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1016,7 +1016,7 @@
                 "id": 89623031,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T21:10:45Z",
+                "last_commit": "2026-11-30T18:33:06Z",
                 "open_issues": 234,
                 "owner": "Exiv2",
                 "repo": "exiv2",
@@ -1224,10 +1224,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-29T23:34:44Z",
-                "open_issues": 288,
+                "open_issues": 287,
                 "owner": "bleachbit",
                 "repo": "bleachbit",
-                "stars": 7641,
+                "stars": 7652,
                 "topics": [
                   "antiforensics",
                   "bleachbit",
@@ -1286,11 +1286,11 @@
                 "id": 343714504,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-27T12:38:51Z",
+                "last_commit": "2026-11-30T09:00:13Z",
                 "open_issues": 91,
                 "owner": "tuxera",
                 "repo": "ntfs-3g",
-                "stars": 1552,
+                "stars": 1553,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:09:42.693Z"
@@ -1519,7 +1519,7 @@
                 "open_issues": 19,
                 "owner": "AlessandroZ",
                 "repo": "LaZagne",
-                "stars": 11107,
+                "stars": 11110,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:09:42.693Z"
@@ -1540,7 +1540,7 @@
                 "open_issues": 7,
                 "owner": "huntergregal",
                 "repo": "mimipenguin",
-                "stars": 4191,
+                "stars": 4192,
                 "topics": [
                   "password-extraction",
                   "post-exploitation"
@@ -1893,7 +1893,7 @@
                 "open_issues": 16,
                 "owner": "DominicBreuker",
                 "repo": "stego-toolkit",
-                "stars": 2703,
+                "stars": 2704,
                 "topics": [
                   "ctf-tools",
                   "docker-image",
@@ -2051,7 +2051,7 @@
                 "open_issues": 35,
                 "owner": "tancik",
                 "repo": "StegaStamp",
-                "stars": 890,
+                "stars": 891,
                 "topics": [
                   "barcode",
                   "qrcode",
@@ -2382,10 +2382,10 @@
                 "language": "Shell",
                 "license": "GPL-2.0",
                 "last_commit": "2026-05-24T19:55:24Z",
-                "open_issues": 23,
+                "open_issues": 24,
                 "owner": "rfxn",
                 "repo": "linux-malware-detect",
-                "stars": 1563,
+                "stars": 1565,
                 "topics": [
                   "bash",
                   "clamav",
@@ -2448,7 +2448,7 @@
                 "open_issues": 21,
                 "owner": "aforensics",
                 "repo": "HiddenVM",
-                "stars": 2691,
+                "stars": 2693,
                 "topics": [
                   "anti-forensics",
                   "antiforensics",
@@ -2713,7 +2713,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:17:58.395Z",
+    "last_updated": "2026-12-01T08:56:38.652Z",
     "original_repository_info": {
       "archived": false,
       "description": "Tools and packages that are used for countering forensic activities, including encryption, steganography, and anything that modify attributes. This all includes tools to work with anything in general that makes changes to a system for the purposes of hiding information.",
